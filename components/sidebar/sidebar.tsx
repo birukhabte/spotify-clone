@@ -120,3 +120,4 @@ const Sidebar = ({ playlists }: { playlists: playlist[] }) => {
 };
 
 export default Sidebar;
+// Updated on 2023-08-07 16:15:00
