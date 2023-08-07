@@ -106,3 +106,4 @@ Running commands with npm `npm run [command]`
 | `dev`                | Starts a development instance of the app |
 | `npx prisma db push` | Push schema to DB                        |
 | `npx prisma studio`  | Opens localhost:5555 prisma studio       |
+// Updated on 2023-08-07 20:19:00
